@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User1.11\\Desktop\\demka27\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\roomwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:roomwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\roomwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:roomwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\addeditroom.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:addeditroom.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\addeditroom.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:addeditroom.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\models\\typeroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:models\\typeroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|c:\\users\\user1.11\\desktop\\demka27\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B00C4891-9507-853E-4BC3-3609B0EA3519}|demka27.csproj|solutionrelative:class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddEditRoom.axaml",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\AddEditRoom.axaml",
+              "RelativeDocumentMoniker": "AddEditRoom.axaml",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\AddEditRoom.axaml",
+              "RelativeToolTip": "AddEditRoom.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T10:09:31.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddEditRoom.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\AddEditRoom.axaml.cs",
+              "RelativeDocumentMoniker": "AddEditRoom.axaml.cs",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\AddEditRoom.axaml.cs",
+              "RelativeToolTip": "AddEditRoom.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T10:09:31.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:54:47.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "Models\\Role.cs",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\Models\\Role.cs",
+              "RelativeToolTip": "Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:54:44.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TypeRoom.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\Models\\TypeRoom.cs",
+              "RelativeDocumentMoniker": "Models\\TypeRoom.cs",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\Models\\TypeRoom.cs",
+              "RelativeToolTip": "Models\\TypeRoom.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:09:54.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RoomWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\RoomWindow.axaml",
+              "RelativeDocumentMoniker": "RoomWindow.axaml",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\RoomWindow.axaml",
+              "RelativeToolTip": "RoomWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T09:02:44.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoomWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\RoomWindow.axaml.cs",
+              "RelativeDocumentMoniker": "RoomWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\RoomWindow.axaml.cs",
+              "RelativeToolTip": "RoomWindow.axaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIAwwCAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T09:02:44.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\Class1.cs",
+              "RelativeDocumentMoniker": "Class1.cs",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\Class1.cs",
+              "RelativeToolTip": "Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T08:57:43.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "MainWindow.axaml",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\MainWindow.axaml",
+              "RelativeToolTip": "MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-30T08:55:14.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\MainWindow.axaml.cs",
+              "RelativeToolTip": "MainWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T08:55:12.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\User1.11\\Desktop\\demka27\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "Models\\Room.cs",
+              "ToolTip": "C:\\Users\\User1.11\\Desktop\\demka27\\Models\\Room.cs",
+              "RelativeToolTip": "Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T08:45:29.57Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

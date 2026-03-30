@@ -1,0 +1,27 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="demka27.AddEditRoom"
+        x:CompileBindings="False"
+        Title="Добавление и редактирвание комнаты">
+
+<StackPanel Orientation="Vertical" VerticalAlignment="Center" HorizontalAlignment="Center">
+		<TextBox Margin="5" Watermark="Введите название" Width="200" Text="{Binding RoomName}"></TextBox>
+		<TextBox Margin="5" Watermark="Введите вместимость" Width="200" Text="{Binding Сapacity}"></TextBox>
+		<TextBox Margin="5" Watermark="Введите цену" Width="200" Text="{Binding Cost}"></TextBox>
+		<TextBox Margin="5" Watermark="Введите мин.время" Text="{Binding MinTime}"></TextBox>
+		<TextBox Margin="5" Watermark="Введите рейтинг" Width="200" Text="{Binding Rating }"></TextBox>
+		<TextBox Margin="5" Watermark="Введите скидку" Width="200" Text="{Binding Discount}"></TextBox>
+		<TextBox Margin="5" Watermark="Введите описание" Width="200" Text="{Binding Description}"></TextBox>
+		<ComboBox Name="TypeRoom" Width="200" Margin="5" PlaceholderText="Выберите тип" />
+		<Image Source="{Binding Photo}" Height="100" Width="100" Margin="5" Name="ImageBox"></Image>
+		<Button Content="Изменить" Margin="5" Click="Edit_Click" IsVisible="False" Name="EditBut"></Button> 
+		<Button Content="Назад" Margin="5" Click="Back_Click"></Button>
+		<Button Content="Создать" Margin="5" Click="Add_Click"></Button>
+		<Button Content="Добавить картинку" Margin="5" Click="AddImage_Click"></Button>
+		<Button Content="Удалить" Margin="5" Click="Delete_Click" IsVisible="False" Name="DeleteBut"></Button>
+	</StackPanel>
+</Window>
+
